@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0c0e17;
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+.top-bar {
+  border-bottom: 2px solid #eab308;
+  padding: 18px 28px;
+}
+
+.top-bar h1 {
+  color: #facc15;
+  font-size: 1.5rem;
+}
+
+.top-bar p {
+  color: #9ca3af;
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 40px;
+}
+
+.calc-card {
+  background: #171929;
+  border: 1px solid #26293d;
+  border-radius: 18px;
+  margin-top: 26px;
+  padding: 22px;
+  width: 340px;
+}
+
+.brand {
+  color: #9ca3af;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.display {
+  background: #12131d;
+  border: 1px solid #292c42;
+  border-radius: 12px;
+  color: #f9fafb;
+  font-size: 2.3rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+  min-height: 76px;
+  overflow-x: auto;
+  padding: 16px 18px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.keys {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.key {
+  background: #23263a;
+  border: 1px solid #2e324a;
+  border-radius: 12px;
+  color: #f3f4f6;
+  cursor: pointer;
+  font-size: 1.15rem;
+  font-weight: 500;
+  height: 54px;
+}
+
+.key:hover {
+  filter: brightness(1.12);
+}
+
+.key-op {
+  background: #332d1c;
+  border-color: #4a4024;
+  color: #facc15;
+}
+
+.key-clear {
+  background: #471c26;
+  border-color: #692635;
+  color: #f87171;
+}
+
+.key-back {
+  background: #381e28;
+  border-color: #542a39;
+  color: #fb7185;
+}
+
+.key-zero {
+  grid-column: span 3;
+}
+
+.key-equals {
+  background: #eab308;
+  border-color: #eab308;
+  color: #11131a;
+  font-size: 1.4rem;
+  font-weight: 700;
+  grid-column: span 4;
+}
+
+.shortcuts {
+  background: #171822;
+  border: 1px solid #2c2a24;
+  border-radius: 10px;
+  padding: 14px 18px;
+  width: min(680px, 92vw);
+}
+
+.shortcuts h2 {
+  color: #facc15;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.shortcuts p {
+  color: #9ca3af;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+kbd {
+  background: #252736;
+  border: 1px solid #3c3f54;
+  border-radius: 4px;
+  color: #e5e7eb;
+  font-size: 0.82rem;
+  padding: 1px 6px;
+}
