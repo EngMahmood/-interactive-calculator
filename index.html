@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 01 - Interactive Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="top-bar">
+      <h1>Task 01 - Interactive Calculator</h1>
+      <p>Week 08 — JavaScript Basics</p>
+    </header>
+
+    <section class="calc-card">
+      <div class="brand">JAVASCRIPT CALCULATOR</div>
+
+      <div class="display" id="display" aria-live="polite">0</div>
+
+      <div class="keys">
+        <button type="button" class="key key-clear" id="btn-clear">C</button>
+        <button type="button" class="key key-back" id="btn-back">⌫</button>
+        <button type="button" class="key key-op">%</button>
+        <button type="button" class="key key-op">/</button>
+
+        <button type="button" class="key key-num">7</button>
+        <button type="button" class="key key-num">8</button>
+        <button type="button" class="key key-num">9</button>
+        <button type="button" class="key key-op">*</button>
+
+        <button type="button" class="key key-num">4</button>
+        <button type="button" class="key key-num">5</button>
+        <button type="button" class="key key-num">6</button>
+        <button type="button" class="key key-op">-</button>
+
+        <button type="button" class="key key-num">1</button>
+        <button type="button" class="key key-num">2</button>
+        <button type="button" class="key key-num">3</button>
+        <button type="button" class="key key-op">+</button>
+
+        <button type="button" class="key key-num key-zero">0</button>
+        <button type="button" class="key key-num">.</button>
+
+        <button type="button" class="key key-equals" id="btn-equals">=</button>
+      </div>
+    </section>
+
+    <section class="shortcuts">
+      <h2>Keyboard Shortcuts</h2>
+      <p>
+        Use <kbd>0–9</kbd> for numbers, <kbd>+ - * /</kbd> for operators,
+        <kbd>Enter</kbd> or <kbd>=</kbd> to calculate, <kbd>Escape</kbd> to clear,
+        <kbd>Backspace</kbd> to delete.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
